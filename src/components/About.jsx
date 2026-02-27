@@ -169,7 +169,7 @@ export default function About() {
           <div className="about-metrics">
             <div className="metric-card reveal">
               <div className="metric-label">Years Experience</div>
-              <div className="metric-value reveal" data-target="7+">
+              <div className="metric-value reveal" data-target="6+">
                 0
               </div>
             </div>
