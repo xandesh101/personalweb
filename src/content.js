@@ -6,6 +6,7 @@ export const site = {
   description:
     "Technical product manager at Samsung. I take AI products from working prototype to daily use, side by side with data scientists and engineers.",
   email: "sandeshkc2876@gmail.com",
+  location: "Austin, Texas",
   linkedin: "https://www.linkedin.com/in/sandesh-k-c/",
 };
 
@@ -126,7 +127,7 @@ export const projects = [
 export const experience = [
   {
     company: "Samsung",
-    role: "Technical Product Manager, AI",
+    role: "Technical Product Manager, AI & Data",
     dates: "Sep 2022 to present",
     text: "I lead AI and machine learning products for semiconductor manufacturing, from discovery through production and adoption. I work daily with engineers and data scientists, and built the RAG prototype that started the department’s AI program.",
   },
@@ -134,7 +135,7 @@ export const experience = [
     company: "Johnson & Johnson",
     role: "Product Owner",
     dates: "Mar 2020 to Aug 2022",
-    text: "I was a product owner in the machine learning space. I defined requirements and acceptance criteria, and shipped improvements with engineering, compliance and business teams.",
+    text: "I was a product owner in the machine learning space, in a regulated medical device environment. I defined requirements and acceptance criteria, and shipped improvements with engineering, compliance and business teams.",
   },
 ];
 

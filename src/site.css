@@ -98,7 +98,8 @@ h2 + .project { margin-top: 28px; }
 
 .contact { background: var(--yellow); }
 .contact h2 { max-width: 22ch; font-size: clamp(30px, 4vw, 48px); }
-.links { display: flex; flex-wrap: wrap; gap: 4px 32px; margin-top: 24px; font-size: 19px; }
+.place { margin-top: 20px; font-size: 19px; }
+.links { display: flex; flex-wrap: wrap; gap: 4px 32px; margin-top: 8px; font-size: 19px; }
 .links a { display: inline-flex; align-items: center; min-height: 44px; }
 
 @media (max-width: 760px) {

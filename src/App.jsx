@@ -18,6 +18,7 @@ const Header = () => (
 const Footer = () => (
   <footer className="band contact" id="contact">
     <h2>Building something with AI? I’d like to hear about it.</h2>
+    <p className="place">I’m based in {site.location}.</p>
     <p className="links">
       <a href={`mailto:${site.email}`}>{site.email}</a>
       <a href={site.linkedin}>LinkedIn</a>
