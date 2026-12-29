@@ -1,17 +1,5 @@
-import React from "react";
-import ReactDOM from "react-dom/client";
-import { BrowserRouter } from "react-router-dom";
-
+// Used by `npm run dev` only. The production build is static HTML (see scripts/prerender.mjs).
+import { createRoot } from "react-dom/client";
 import App from "./App";
-import ScrollToTop from "./components/ScrollToTop";
 
-import "./styles/globals.css";
-
-ReactDOM.createRoot(document.getElementById("root")).render(
-  <React.StrictMode>
-    <BrowserRouter>
-      <ScrollToTop />
-      <App />
-    </BrowserRouter>
-  </React.StrictMode>
-);
+createRoot(document.getElementById("root")).render(<App path={window.location.pathname} />);
